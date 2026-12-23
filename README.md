@@ -1,5 +1,5 @@
 <div align="center">
-抖音直播录制工具
+<h1>$\color{red}{抖音直播录制工具}$</h1>
 </div>
 
 主要功能：
