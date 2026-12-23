@@ -1,6 +1,6 @@
 <div align="center">
 抖音直播录制工具
-<div align="center">
+
 
 主要功能：
 
