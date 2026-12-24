@@ -4,7 +4,7 @@
 
 主要功能：
 
-一、支持录制3种格式网址
+一、支持录制3种格式网址及批量导入
 
 1、主播主页：https://www.douyin.com/user/MS4wLjABAAAAltwgvfEGZhxPKpLrpVYxrAE-
 
