@@ -44,7 +44,7 @@
 
 1、配置文件config.yml里的默认配置
 
-{{ .Live.GetPlatformCNName }}/{{ with .Live.GetOptions.GirlName }}{{ . | filenameFilter }}{{ else }}{{ .GirlName | filenameFilter }}{{ end }}/[{{ now | date "2006-01-02 15-04-05"}}][{{ .GirlName | filenameFilter }}][{{ .GirlName | filenameFilter }}][{{ .RoomName | filenameFilter }}].flv
+抖音/{{ with .Live.GetOptions.GirlName }}{{ . | filenameFilter }}{{ else }}{{ .GirlName | filenameFilter }}{{ end }}/[{{ now | date "2006-01-02 15-04-05"}}][{{ .GirlName | filenameFilter }}][{{ .GirlName | filenameFilter }}][{{ .RoomName | filenameFilter }}].flv
 
 2、可用变量及说明
 
@@ -54,13 +54,11 @@
 
 .UniqueID	      抖音号
 
-.PlatformCNName	平台中文名（如“抖音”）
-
 .Now	          当前时间（可通过 now 函数格式化）
 
 3、config.yml配置示例
 
-out_put_tmpl: "{{ .Live.PlatformCNName }}/{{ .UniqueID }}/{{ now | date \"2006-01-02\" }}_{{ .GirlName | filenameFilter }}.flv"
+out_put_tmpl: "抖音/{{ .UniqueID }}/{{ now | date \"2006-01-02\" }}_{{ .GirlName | filenameFilter }}.flv"
 
 out_put_tmpl: "{{ .GirlName | filenameFilter }}_{{ .UniqueID }}/[{{ now | date \"2006-01-02 15-04-05\" }}].flv"
 
@@ -70,6 +68,8 @@ out_put_tmpl: "{{ .GirlName | filenameFilter }}_{{ .UniqueID }}/[{{ now | date \
 
 2、解压缩得到“抖音直播录制工具.exe”和“config.yml”
 
-3、（可选）根据需要修改“config.yml”
+3、自行下载ffmpeg，推荐使用ffmpeg-n8.0-16-gd8605a6b55-win64-gpl-8.0
 
-4、运行“抖音直播录制工具.exe”
+4、根据需要修改“config.yml”里ffmpeg.exe的路径
+
+5、运行“抖音直播录制工具.exe”
