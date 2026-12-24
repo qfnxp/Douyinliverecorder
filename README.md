@@ -2,8 +2,6 @@
 <h1><b>抖音直播录制工具</b></h1>
 </div>
 
-主要功能：
-
 一、支持录制3种格式网址及批量导入
 
 1、主播主页：https://www.douyin.com/user/xxx
@@ -64,7 +62,7 @@ out_put_tmpl: "抖音/{{ .UniqueID }}/{{ now | date \"2006-01-02\" }}_{{ .GirlNa
 
 out_put_tmpl: "{{ .GirlName | filenameFilter }}_{{ .UniqueID }}/[{{ now | date \"2006-01-02 15-04-05\" }}].flv"
 
-使用方法（本程序仅适用于windows平台）：
+六、使用方法（本程序仅适用于windows平台）：
 
 1、下载“Douyinliverecorder-v1.0.zip”
 
