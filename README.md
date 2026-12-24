@@ -64,7 +64,7 @@ out_put_tmpl: "{{ .GirlName | filenameFilter }}_{{ .UniqueID }}/[{{ now | date \
 
 使用方法（本程序仅适用于windows平台）：
 
-1、下载“抖音直播录制工具.zip”
+1、下载“Douyinliverecorder-v1.0.zip”
 
 2、解压缩得到“抖音直播录制工具.exe”和“config.yml”
 
