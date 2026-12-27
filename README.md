@@ -73,3 +73,5 @@ out_put_tmpl: "{{ .GirlName | filenameFilter }}_{{ .UniqueID }}/[{{ now | date \
 4、根据需要修改“config.yml”里ffmpeg.exe的路径
 
 5、运行“抖音直播录制工具.exe”
+
+6、在浏览器地址栏访问127.0.0.1即可，推荐使用chrome浏览器
